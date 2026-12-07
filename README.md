@@ -95,4 +95,4 @@ See [docs/METRICS_CHEATSHEET.md](docs/METRICS_CHEATSHEET.md) for every formula, 
 
 ## Background
 
-This repo was built as a hands-on project for Session 11 (Product & Business Metrics) of an AI Product Management cohort. The RetailMart GPT / AtliQ worked examples in `worked_examples.py` and `tests/test_worked_examples.py` reproduce that session's case study.
+This repo was built as a hands-on project for (Product & Business Metrics) of an AI Product Manager. The RetailMart GPT worked examples in `worked_examples.py` and `tests/test_worked_examples.py` reproduce that session's case study.
